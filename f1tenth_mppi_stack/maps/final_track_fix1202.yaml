@@ -1,0 +1,12 @@
+# final_track.pgm + the boundary the laser saw in the corner at s 42-46 (bag run_1202_133959, 2026-12-02):
+# 0.2-0.3 m further into the track than the map of 2026-11-30. For the raceline optimizer only
+free_thresh: 0.196
+image: final_track_fix1202.pgm
+mode: trinary
+negate: 0
+occupied_thresh: 0.65
+origin:
+- -9.104
+- -6.143
+- 0
+resolution: 0.05
